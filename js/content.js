@@ -43,7 +43,7 @@ const PROJECTS = [
     about: 'Gym management app that began as a hackathon team project, with QR-code scanning, subscriptions, visit history and separate views for members, gym owners and admins. Installs on a phone.' },
   { name: 'Education Knowledge Graph', kind: 'AI', tech: 'Python, FastAPI, RDF, SHACL, Ollama', url: 'https://github.com/mihacarce33/mk-education-knowledge-graph',
     about: 'Translates education ontologies into Macedonian with a local language model, adds data on Macedonian universities and validates the resulting graph.' },
-  { name: 'Stock Market Prediction', kind: 'AI', tech: 'Python, LSTM', url: 'https://github.com/mihacarce33/MB',
+  { name: 'Stock Market Prediction', kind: 'AI', tech: 'Python, LSTM', url: 'https://github.com/mihacarce33/macedonian-stock-prediction',
     about: 'Web app by a team of three that combines technical and fundamental analysis of Macedonian stocks with price prediction.' },
   { name: 'BookStore', kind: 'Web', tech: 'C#, ASP.NET Core MVC, Entity Framework Core', url: 'https://github.com/mihacarce33/Book-Store',
     about: 'Online bookshop built as a team project, with a catalogue, cart, checkout, user roles and an admin panel. Imports books from a public API.' },
