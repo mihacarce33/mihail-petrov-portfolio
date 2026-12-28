@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mihail Petrov</title>
+<meta name="claude:search" content="Personal portfolio website of a full stack developer. Visitors read about work experience, filter a numbered project list, browse skills and education, and find contact links. White or dark page with a large two-line name, a portrait, a faint grid and blue accents. Also called a developer portfolio, personal site or online CV.">
+<meta name="description" content="Mihail Petrov, full stack developer from North Macedonia. Angular, TypeScript, Node.js, NestJS, Java and MySQL. Banking, compliance and SaaS products.">
+<meta property="og:title" content="Mihail Petrov, Full Stack Developer">
+<meta property="og:description" content="Banking, compliance and SaaS products with Angular, TypeScript, Node.js and Java.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b7ccc'/%3E%3Cpath d='M7 23V9h3.6L16 17l5.4-8H25v14h-3.6v-8L16 22.500 10.600 15v8z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mihail Petrov","jobTitle":"Full Stack Developer","worksFor":{"@type":"Organization","name":"Vista Point"},"alumniOf":"Faculty of Computer Science and Engineering, Ss. Cyril and Methodius University in Skopje","email":"petrovmihail1011.2@gmail.com","knowsLanguage":["mk","en","de"],"sameAs":["https://www.linkedin.com/in/petrovmihail10","https://github.com/mihacarce33"]}</script>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="header" id="header">
+  <div class="header-inner">
+    <nav id="nav" aria-label="Sections">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn" id="theme" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 1 1 9.500 4a7 7 0 0 0 10.500 10.500z"/></svg></button>
+      <button class="icon-btn menu-btn" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero"><div class="hero-in">
+    <div class="hero-text">
+      <h1 aria-label="Mihail Petrov"><span class="line"><span>MIHAIL</span></span><span class="line outline"><span>PETROV</span></span></h1>
+      <p class="role line"><span>Full Stack Developer</span></p>
+      <div class="row">
+        <!--CV--><a class="btn primary" href="assets/Mihail_Petrov_CV_EN.pdf" download><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.500-4.500M12 15l4.500-4.500M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>Download CV</a><!--/CV-->
+        <a class="btn" href="https://github.com/mihacarce33" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/petrovmihail10" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn" href="mailto:petrovmihail1011.2@gmail.com">Email</a>
+      </div>
+    </div>
+    <figure class="hero-photo"><div class="photo"><img src="assets/photo.jpg" width="880" height="1174" alt="Portrait of Mihail Petrov"></div><figcaption><span class="mini">Based in</span>North Macedonia</figcaption></figure>
+  </div></section>
+
+  <section class="section w-6xl" id="about">
+    <div class="head"><p class="eyebrow">About</p><h2>Who I am</h2></div>
+    <div class="about">
+      <div class="prose">
+        <p>Full stack developer with production experience in banking, compliance and SaaS. I joined Vista Point as an intern in 2024 and moved into a full-time role three months later.</p>
+        <p>I work across the whole stack: Angular on the front end, Node.js and NestJS behind it, MySQL and Redis underneath. Most of my work is in products where mistakes are expensive: customer onboarding for digital banking, anti-money-laundering checks and sanctions screening. I also build scheduling software, search services in Java and features that put AI models to practical use.</p>
+        <p>Alongside the job I'm studying for a master's degree in Software Engineering at FINKI in Skopje, and I'm vice president of the youth organisation AGRO-VINKA.</p>
+      </div>
+      <dl><div><dt class="mini">English</dt><dd>C1 · German B1</dd></div><div><dt class="mini">Studying</dt><dd>Master's, Software Engineering</dd></div><div><dt class="mini">Based</dt><dd>North Macedonia</dd></div></dl>
+    </div>
+  </section>
+
+  <div class="tape" aria-hidden="true"><div id="tape1"></div><div id="tape2" class="back"></div></div>
+
+  <section class="section w-4xl" id="experience"><div class="head"><p class="eyebrow">Experience</p><h2>Where I've worked</h2></div><div id="jobs"></div></section>
+  <section class="section w-6xl" id="projects"><div class="head"><p class="eyebrow">Projects</p><h2>Things I've built</h2></div>
+    <div class="filter" id="filter" role="group" aria-label="Filter by category"><span id="count" aria-live="polite"></span></div><ol id="list"></ol></section>
+  <section class="section w-6xl" id="skills"><div class="head"><p class="eyebrow">Skills</p><h2>What I work with</h2></div><div id="skill-list"></div></section>
+  <div class="education"><section class="section w-5xl" id="education"><div class="head"><p class="eyebrow">Education</p><h2>Academic background</h2></div><div id="degrees"></div>
+    <h3 class="mini wide">Key coursework</h3><div class="courses" id="courses"></div>
+    <div class="langs"><span class="mini">Languages</span><b>Macedonian (Native) · English (C1) · German (B1)</b></div></section></div>
+</main>
+
+<footer class="contact" id="contact"><div class="contact-inner">
+  <div class="contact-top"><div><p class="eyebrow">Contact</p><h2>Let's work together.</h2><a class="mail" href="mailto:petrovmihail1011.2@gmail.com">petrovmihail1011.2@gmail.com<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.500 6H5.250A2.250 2.250 0 0 0 3 8.250v10.500A2.250 2.250 0 0 0 5.250 21h10.500A2.250 2.250 0 0 0 18 18.750V10.500M7.500 16.500 21 3m0 0h-5.250M21 3v5.250"/></svg></a></div>
+  <div class="row"><a class="btn primary" href="mailto:petrovmihail1011.2@gmail.com"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg>Say hello</a><a class="btn" href="https://www.linkedin.com/in/petrovmihail10" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="https://github.com/mihacarce33" target="_blank" rel="noopener noreferrer">GitHub</a><!--CV--><a class="btn" href="assets/Mihail_Petrov_CV_EN.pdf" download>CV.pdf</a><!--/CV--></div></div>
+  <div class="contact-end"><span>petrovmihail1011.2@gmail.com</span><span>© 2026 Mihail Petrov</span></div>
+</div></footer>
+<div class="peek" id="peek" aria-hidden="true"><div></div></div>
+<div class="ring" id="ring" aria-hidden="true"><i></i></div><div class="dot" id="dot" aria-hidden="true"><i></i></div>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
