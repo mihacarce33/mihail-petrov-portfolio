@@ -46,7 +46,7 @@ const PROJECTS = [
   { name: 'Stock Market Prediction', kind: 'AI', tech: 'Python, LSTM', url: 'https://github.com/mihacarce33/macedonian-stock-prediction',
     about: 'Web app by a team of three that combines technical and fundamental analysis of Macedonian stocks with price prediction.' },
   { name: 'BookStore', kind: 'Web', tech: 'C#, ASP.NET Core MVC, Entity Framework Core', url: 'https://github.com/mihacarce33/Book-Store',
-    about: 'Online bookshop built as a team project, with a catalogue, cart, checkout, user roles and an admin panel. Imports books from a public API.' },
+    about: 'Online bookshop with a catalogue, cart, checkout, user roles and an admin panel. Imports books from a public API.' },
   { name: 'ParkSmart', kind: 'Mobile', tech: 'React Native, Expo, Flask, PostgreSQL', url: '',
     about: 'Student team project: a parking app for Skopje where drivers report free spaces on a live map, with a leaderboard and an AI assistant.' },
 ];
